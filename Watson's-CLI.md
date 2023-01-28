@@ -3,11 +3,11 @@
 
 ## General considerations
 
-Most of the command options can be automatically enabled/disabled in the configuration of tt. This allows you to easily customize tt to the way you use it.
+Most of the command options can be automatically enabled/disabled in the configuration of watson. This allows you to easily customize tt to the way you use it.
 
 ## Synopsis
 
-    tt 
+    watson 
 
 ## Tracking time
 
@@ -15,7 +15,7 @@ Most of the command options can be automatically enabled/disabled in the configu
 
 The `start` command allows to start tracking time of a project with an optional number of tags associated.
 
-    tt start [options] project [+tag...]
+    watson start [options] project [+tag...]
 
 Options:
 * `-g/-G`: Leave (-g) or not (-G) a gap between the previous frame and the new one. Default: Leave gap.
@@ -28,7 +28,7 @@ Options:
 
 The `stop` command stops the tracking in course setting the final time to the current date, unless the `--at` option is provided.
 
-    tt stop [options]
+    watson stop [options]
 
 Options:
 * `--at datetime`: Set the date and time to stop the current tracked project.
@@ -37,13 +37,13 @@ Options:
 
 The `cancel` command cancels the tracking in course.
 
-    tt cancel
+    watson cancel
 
 ### status
 
 The `status` command shows the currently tracked project, tags and elapsed time.
 
-    tt status [options]
+    watson status [options]
 
 Options:
 * `-p`: output only the project
@@ -54,7 +54,7 @@ Options:
 
 The `add` command allows to add time to a project that was not tracked live.
 
-    tt add [options] [+tag...]
+    watson add [options] [+tag...]
 
 Options:
 * `-f datetime`: Date and time of start of tracked project (required).
@@ -68,7 +68,7 @@ Options:
 
 The `log` command shows each timespan tracked in a given interval (by default, the last 7 days).
 
-    tt log [options]
+    watson log [options]
 
 Options:
 
@@ -136,7 +136,7 @@ Options:
 
 The `report` command shows a report of time spent on each project and tag, during the given time interval (by default, the last 7 days).
 
-    tt report [options]
+    watson report [options]
 
 Options:
 
@@ -174,7 +174,7 @@ Options:
 
 The `projects` command prints a list of all tracked projects, or, if tags are provided, only those matching all the given tags.
 
-    tt projects [tags]
+    watson projects [tags]
 
 Notes:
 * Tags are separated by white-space.
@@ -183,7 +183,7 @@ Notes:
 
 The `tags` command prints a list of all tracked tags, or, if projects are provided, only those matching all the given projects.
 
-    tt tags [projects]
+    watson tags [projects]
 
 Notes:
 * Projects are separated by white-space.
